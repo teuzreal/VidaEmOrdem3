@@ -1,24 +1,20 @@
-# Vida em Ordem 3.0
+# Vida em Ordem 3.0 — Neon Edition
 
-PWA responsivo para iPhone, com interface escura minimalista e detalhes lilás.
+Atualização visual inspirada na referência enviada: fundo preto-violeta, painéis escuros, acentos luminosos azul/lilás/rosa, indicadores circulares, calendário e gráficos compactos.
 
-## Novidades da versão 3.0
-- Calendário mensal com compromissos, tarefas com data, faturas, lembretes e previsão de pagamentos nos dias 5 e 20.
-- Lembretes com alertas dentro do app e opção de solicitar permissão para notificações do navegador.
-- Projeção estimada de salário baseada no valor/hora, horas por dia e dias por semana do perfil.
-- Gráfico de entradas e saídas dos últimos seis meses.
-- Backups exportáveis em JSON, importação validada e até três cópias automáticas locais para restauração.
-- Mantém finanças, faturas, valores a receber, metas, hábitos, agenda e rotina semanal.
+Mantém as funcionalidades da versão 3.0:
+- Finanças, entradas, saídas e reserva
+- Faturas e valores a receber
+- Agenda, calendário, tarefas e lembretes internos
+- Projeção de pagamentos quinzenais
+- Metas, hábitos e estatísticas
+- Exportação/importação de backup e cópias locais
 
-## Publicar no GitHub Pages
-1. Exporte um backup dentro de Ajustes antes de substituir a versão anterior.
-2. Extraia todos os arquivos deste ZIP e substitua os arquivos antigos no repositório.
-3. Faça commit/push e aguarde a publicação do GitHub Pages.
-4. Abra o site no Safari do iPhone. Se aparecer a versão antiga, feche o app instalado, atualize a página no Safari e, se necessário, remova e adicione novamente o ícone à Tela de Início.
+## Publicar
+1. Exporte um backup no app atual.
+2. Extraia o ZIP.
+3. Substitua os arquivos do repositório GitHub pelos arquivos desta pasta.
+4. Faça commit/push e aguarde o GitHub Pages.
+5. Reabra pelo Safari. Se o app instalado mantiver a versão anterior, feche-o e abra o site no Safari para atualizar o cache.
 
-## Limitações importantes
-- Os dados permanecem no armazenamento local deste navegador/dispositivo. Não há login nem sincronização em nuvem.
-- Cópias automáticas também ficam no armazenamento local; exporte um backup JSON para outro local regularmente.
-- Lembretes e notificações no navegador dependem do app/navegador estar ativo e das permissões disponíveis. Notificações garantidas com o app fechado no iPhone exigem infraestrutura de push e configuração adicional no servidor; esta versão não promete esse comportamento.
-- A previsão de salário é uma estimativa, não um lançamento de pagamento. Ajuste o valor/hora e a jornada no menu Ajustes.
-- Os dados de exemplo herdados da versão anterior devem ser revisados e editados/excluídos.
+Os dados permanecem locais no dispositivo/navegador. Notificações push com o app fechado e sincronização em nuvem não fazem parte desta versão.
